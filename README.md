@@ -170,7 +170,7 @@ Interactive filters allow users to explore performance by month, sales channel a
 
 **Dashboard preview:**
 
-![Kora Sales Performance Dashboard](dashboard/dashboard_screenshot.png)
+<img width="640" height="341" alt="image" src="https://github.com/user-attachments/assets/e18e6fb7-f234-4301-9119-bcc861677327" />
 
 ---
 
